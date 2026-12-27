@@ -1,0 +1,28 @@
+{
+  "name": "playwright-ui-automation-portfolio",
+  "version": "1.0.0",
+  "description": "End-to-end UI test automation portfolio using Playwright, JavaScript and GitHub Actions.",
+  "main": "index.js",
+  "scripts": {
+  "test": "playwright test",
+  "test:headed": "playwright test --headed",
+  "test:ui": "playwright test --ui",
+  "report": "playwright show-report"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ro-ta/playwright-ui-automation-portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ro-ta/playwright-ui-automation-portfolio/issues"
+  },
+  "homepage": "https://github.com/ro-ta/playwright-ui-automation-portfolio#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
